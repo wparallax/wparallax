@@ -1,16 +1,14 @@
-## Hi there 👋
+# wParallax
 
-<!--
-**wparallax/wparallax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Window parallax maps for architectural visualization**: believable, fully lit
+interiors behind every window, from a single flat plane.
 
-Here are some ideas to get you started:
+- 🌐 Website: https://wparallax.com
+- 🎁 Free Starter Pack with the wParallax Library plugin for 3ds Max:
+  https://wparallax.gumroad.com/l/YyRmU
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## In this repository
+
+- `legacy/` – older shaders and example scenes, provided as is and no longer supported
+
+Questions: hello@wparallax.com
